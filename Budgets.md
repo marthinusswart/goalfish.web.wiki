@@ -1,4 +1,4 @@
-# Budgets
+# Overview
 
 A budget is a recurring expense e.g. gas, electricity, school fees etc. Periodic deposits are made into a budget over time and funds can be withdrawn from the budget. All the funds are managed using an underlying account (savings, transacting etc.) at a deposit taking institution (bank, credit union etc.)
 
