@@ -5,3 +5,4 @@
 * [Members] (https://github.com/marthinusswart/goalfish.web/wiki/Members)
 * [Financial Features] (https://github.com/marthinusswart/goalfish.web/wiki/Financial-Features)
     * [Underlying Accounts] (https://github.com/marthinusswart/goalfish.web/wiki/Underlying-Accounts)
+    * [Journals] (https://github.com/marthinusswart/goalfish.web/wiki/Journals)
