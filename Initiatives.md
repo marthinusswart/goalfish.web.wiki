@@ -1,4 +1,4 @@
-# Initiatives
+# Overview
 
 Initiatives are goals you want to save up for. Periodic deposits are made into an initiative over time. Funds can be withdrawn from the initiative. All the funds are managed using an underlying account (savings, transacting etc.) at a deposit taking institution (bank, credit union etc.) 
 
