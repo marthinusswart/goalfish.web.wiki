@@ -7,4 +7,4 @@ The web UI to interact with the goalfish services. goalfish.web manages all the 
 ## Virtual Machine
 A ready to use vm can be downloaded using this link [goalfish.vm](https://www.dropbox.com/s/t3lpmf2a783s2qg/goalfish-ubuntu-vm.zip?dl=0).
 
-It is a Virtualbox VM can is fully configured. Download and start the vm to use the goalfish app locally.
+It is a Virtualbox VM and is fully configured. Download and start the vm to use the goalfish app locally.
